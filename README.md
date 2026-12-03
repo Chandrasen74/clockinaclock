@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/clockinaclock/  
 **Repository:** https://github.com/Chandrasen74/clockinaclock
 
+![Demo GIF of clockinaclock](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of clockinaclock](screenshot.png)
+
+
+</details>
 
 ## Overview
 `clockinaclock` is a creative "clock made of clocks" time visualization. It renders the current time using a grid of analog clocks whose hands form each digit.
